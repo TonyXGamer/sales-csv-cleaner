@@ -32,5 +32,5 @@ Grand Total,1245.00
 Requires Python 3 (nothing extra to install).
 
 1. Put your sales files (columns: item, price, quantity) in the same folder as the script.
-2. Run: `python clean_sales.py`
+2. Run: `python csv_cleaner.py`
 3. Open the `report_*.csv` files.
